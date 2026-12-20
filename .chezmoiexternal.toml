@@ -1,0 +1,10 @@
+[".gemini/antigravity-cli/agy-statusline/statusline.py"]
+    type = "file"
+    url = "https://raw.githubusercontent.com/feefs/agy-statusline/master/statusline.py"
+    refreshPeriod = "168h"
+
+[".gemini/antigravity-cli/agy-statusline/statusline.sh"]
+    type = "file"
+    url = "https://raw.githubusercontent.com/feefs/agy-statusline/master/statusline.sh"
+    executable = true
+    refreshPeriod = "168h"
