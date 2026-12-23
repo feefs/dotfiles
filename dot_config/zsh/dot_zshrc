@@ -89,6 +89,25 @@ alias ll="eza -alh"
 alias buu="brew update --verbose && brew upgrade"
 alias vim="nvim"
 
+### FUNCTIONS
+agyav() {
+    local out rc
+    local red=$'\e[31m' reset=$'\e[0m'
+    out=$(agy server status 2>&1)
+    rc=$?
+    if (( rc != 0 )); then
+        print -r -- "${red}"'$(agy server status) failed:'"${reset}" >&2
+        print -r -- "$out" >&2
+        return $rc
+    fi
+    if ! print -r -- "$out" | grep -q "Mode: remote-control"; then
+        print -r -- "${red}"'"Mode: remote-control" not found in $(agy server status):'"${reset}" >&2
+        print -r -- "$out" >&2
+        return 1
+    fi
+    agy agentview "$@"
+}
+
 ### TMUX
 # attach to tmux automatically
 if [ -z "$TMUX" ]; then
