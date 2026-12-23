@@ -1,4 +1,5 @@
 {
+  "bots.reopen_decisions": ["alt+r"],
   "cli.clear_screen": ["ctrl+l"],
   "cli.cycle_mode": ["shift+tab"],
   "cli.enter": ["enter"],
@@ -36,7 +37,7 @@
   "swarm.dismiss": ["alt+x"],
   "view.review_artifact": ["ctrl+r"],
   "view.toggle_trajectory": ["ctrl+o"],
-  "vim.insert.insert_newline": ["alt+enter", "enter", "shift+enter"],
+  "vim.insert.insert_newline": ["alt+enter", "ctrl+j", "enter", "shift+enter"],
   "vim.insert.submit": ["ctrl+enter", "ctrl+s"],
   "vim.normal.submit": ["ctrl+enter", "ctrl+s"],
   "voice.start_dictation": ["f5"]
